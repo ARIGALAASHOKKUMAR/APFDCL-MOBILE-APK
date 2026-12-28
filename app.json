@@ -17,7 +17,8 @@
           }
         }
       ],
-      "expo-video"
+      "expo-video",
+      "expo-status-bar"
     ],
     "ios": {
       "supportsTablet": true,
